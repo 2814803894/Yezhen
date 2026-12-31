@@ -1,0 +1,77 @@
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.chip, .tools select,.chat-study input{border:1px solid #cddbcc;background:var(--paper);color:var(--green);border-radius:12px;padding:9px 13px;font:inherit;font-size:14px;line-height:1.45;max-width:100%}
+.chip:hover:enabled,.chip.selected,.plant-card:hover,.thumb:hover{background:#e3eedc;border-color:#76a285}
+.chip.solid{background:var(--green);color:white;border-color:transparent}
+.chip.solid:hover:enabled{background:#173d2b}
+.chip:disabled{opacity:.46}
+.farm-title,#study-view>.tools{margin:32px 0 22px}
+.farm-title h1,#library-title{font-size:clamp(26px,3vw,36px);margin-right:auto}
+.farm-grid{display:grid;grid-template-columns:1fr 2.05fr 1.06fr;gap:16px}
+.farm-grid .panel{padding:20px;font-size:14px}
+.farm-grid h2,.samples h2,.chat-study h2{font-size:20px;letter-spacing:-.03em}
+.farm-grid h3{font-size:15px;margin:14px 0 8px}
+input[type=range]{accent-color:var(--green);cursor:pointer}
+.settings label,.gauge{display:block;margin-top:14px}
+.settings b,.gauge b{float:right;font-variant-numeric:tabular-nums;color:var(--green)}
+.settings input{display:block;width:100%;margin:7px 0;height:16px}
+.presets{display:flex;flex-wrap:wrap;gap:6px}
+.presets .chip{font-size:13px;flex:1 0 44%;padding:6px 3px;border-radius:8px}
+.stage{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:18px;background:var(--paper);overflow:hidden}
+.scene{position:relative;overflow:hidden;flex:1;background:linear-gradient(#c4e5de,#efdbb8)}
+.scene svg,.trend svg{display:block;width:100%}
+.scene svg{height:100%;position:absolute;overflow:visible}
+.scene span{position:absolute;top:16px;left:16px;padding:7px 13px;border-radius:24px;background:#fffef9e6;color:var(--green);font-weight:650;font-size:14px}
+@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.2deg)}}
+@media(prefers-reduced-motion:no-preference){.canopy{animation:sway 5s ease-in-out infinite alternate}}
+.timeline{padding:16px 8px;justify-content:center;gap:6px}
+.timeline .chip{padding:9px 10px}
+.gauge>div,.gauge>div>div{height:6px;background:#e8eee4;border-radius:6px;margin-top:6px}
+.trend{margin-top:18px;color:var(--muted);font-size:12px}
+.stats p,.fine{color:var(--muted);line-height:1.7;font-size:13px}
+.stats .delta{font-weight:bold;color:var(--green)}
+.stats button{width:100%;margin-top:9px}
+.fine{margin-top:16px}
+.plant-card{display:flex;align-items:center;gap:18px;padding:12px;border-radius:16px;background:var(--paper);border:1px solid var(--line);text-align:left;color:var(--ink)}
+.plant-card img{width:32%;border-radius:11px;aspect-ratio:1}
+.plant-card small{display:block;color:var(--muted);margin-top:5px;font-size:13px}
+.samples article,.paired{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1fr);gap:26px}
+.samples.paired{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.paired article{display:block}
+.lens{overflow:hidden;border-radius:12px;cursor:zoom-in;touch-action:pan-y;max-width:440px;margin:auto}
+.lens img{width:100%;display:block;aspect-ratio:1;pointer-events:none}
+.samples .tools{margin:12px auto;justify-content:center;flex-wrap:nowrap}
+.thumb{padding:3px;border:1px solid var(--line);background:white;border-radius:9px;max-width:26%}
+.thumb img{display:block;border-radius:6px;width:54px;max-width:100%}
+.samples .chip,.samples a{margin:12px 6px 0 0}
+.samples a{display:block;font-size:13px;color:var(--green)}
+.chat-study{margin-top:16px}
+.chat-study .tools,.chat-study strong{margin-top:14px}
+.chat-study strong{display:block}
+.chat-study input{min-width:0;flex:1}
+.chat-study p{line-height:1.7;margin-top:8px;white-space:pre-line}
+@media(max-width:1020px){
+.farm-grid{grid-template-columns:240px 1fr}
+.stats{grid-column:1/-1}
+.trend svg{max-width:300px}
+}
+@media(max-width:760px){
+.docs-link{display:none}
+.navigation{justify-content:space-between;gap:4px}
+.nav-link{padding-inline:2px}
+.farm-title h1{width:100%;margin-bottom:8px}
+.farm-title,#study-view>.tools{margin:18px 0}
+.farm-grid{display:flex;flex-direction:column;gap:12px}
+.stage{order:-1}
+.scene svg{position:static;overflow:hidden}
+.timeline{padding:10px 4px}
+.timeline .chip{font-size:12px;padding:8px 5px}
+.settings{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.settings h2,.settings h3,.presets{grid-column:1/-1}
+.presets .chip{flex-basis:29%}
+.samples article{display:block;padding:14px}
+.samples.paired{gap:5px}
+.paired article{padding:8px;overflow-wrap:anywhere}
+.paired h2{font-size:16px}
+.paired .knowledge-fields{display:block;font-size:13px}
+.paired dd{margin:6px 0 12px}
+}

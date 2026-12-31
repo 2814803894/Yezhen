@@ -1,0 +1,11 @@
+{
+  "model": "ResNet18",
+  "best_epoch": 30,
+  "test_loss": 0.020844203686075553,
+  "accuracy": 0.994397235969745,
+  "macro_precision": 0.9930448185423644,
+  "macro_recall": 0.9917735615173583,
+  "macro_f1": 0.9923151554749013,
+  "weighted_f1": 0.994404761938447,
+  "parameters": 11196006
+}

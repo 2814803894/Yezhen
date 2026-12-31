@@ -1,0 +1,20 @@
+{
+  "experiment": "MobileNetV3-Large with class-weighted cross entropy",
+  "base_checkpoint": "models/mobilenetv3_best.pth",
+  "loss": "Weighted CrossEntropyLoss",
+  "class_weight_formula": "N / (C * class_count)",
+  "optimizer": "AdamW",
+  "learning_rate": 1e-05,
+  "weight_decay": 0.0001,
+  "epochs_max": 5,
+  "early_stopping_patience": 2,
+  "batch_size": 64,
+  "image_size": 224,
+  "seed": 42,
+  "num_classes": 38,
+  "train_size": 38118,
+  "validation_size": 5463,
+  "test_size": 10709,
+  "device": "cuda:0",
+  "amp": true
+}

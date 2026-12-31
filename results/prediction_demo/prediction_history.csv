@@ -1,0 +1,2 @@
+﻿image_path,predicted_class,predicted_class_id,confidence,latency_ms,model,top1_class,top1_confidence,top2_class,top2_confidence,top3_class,top3_confidence
+data/raw/color/Apple___Apple_scab/0261a6e4-21f8-481a-8827-b674e6955644___FREC_Scab 3055.JPG,Apple___Apple_scab,0,1.0,288.251300000411,MobileNetV3-Large,Apple___Apple_scab,1.0,Tomato___Early_blight,3.650690513778976e-11,Potato___Late_blight,1.703249000173379e-11

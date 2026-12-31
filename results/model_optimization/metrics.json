@@ -1,0 +1,13 @@
+{
+  "model": "MobileNetV3-Large + Weighted CE",
+  "best_epoch": 2,
+  "test_loss": 0.01943617678404929,
+  "accuracy": 0.9943038565692408,
+  "macro_precision": 0.9930222496061492,
+  "macro_recall": 0.9917770562837163,
+  "macro_f1": 0.992305089231422,
+  "weighted_f1": 0.9943141818158681,
+  "parameters": 4250710,
+  "training_time_minutes": 21.245156451666844,
+  "peak_gpu_memory_gb": 1.4484148025512695
+}
