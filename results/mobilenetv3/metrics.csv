@@ -1,0 +1,2 @@
+﻿model,best_epoch,test_loss,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,parameters,trainable_parameters,latency_ms_mean,latency_ms_median,training_time_minutes,peak_gpu_memory_gb
+MobileNetV3-Large,10,0.02022039642052586,0.994397235969745,0.9932207944993184,0.9917807677647591,0.9924102019179424,0.9943980454994746,4250710,4250710,8.989842000228236,8.649949999380624,83.50136749666672,1.448414325714111

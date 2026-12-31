@@ -1,0 +1,11 @@
+{
+  "source": "results/mobilenetv3/test_predictions.csv",
+  "seed": 42,
+  "method": "按类别编号从 0 到 37 依次用同一 random.Random(42) 实例 sample 每类 3 张，合并后 shuffle。仅发送单张原始图片和统一提示词。",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": "disabled",
+  "max_tokens": 40,
+  "prompt": "请对这张植物叶片照片做单标签分类。根据作物和叶片外观从以下38个类别中选出最匹配的一个。只返回类别编号0至37，不附加解释。\n0. Apple / Apple scab\n1. Apple / Black rot\n2. Apple / Cedar apple rust\n3. Apple / healthy\n4. Blueberry / healthy\n5. Cherry (including sour) / Powdery mildew\n6. Cherry (including sour) / healthy\n7. Corn (maize) / Cercospora leaf spot Gray leaf spot\n8. Corn (maize) / Common rust \n9. Corn (maize) / Northern Leaf Blight\n10. Corn (maize) / healthy\n11. Grape / Black rot\n12. Grape / Esca (Black Measles)\n13. Grape / Leaf blight (Isariopsis Leaf Spot)\n14. Grape / healthy\n15. Orange / Haunglongbing (Citrus greening)\n16. Peach / Bacterial spot\n17. Peach / healthy\n18. Pepper, bell / Bacterial spot\n19. Pepper, bell / healthy\n20. Potato / Early blight\n21. Potato / Late blight\n22. Potato / healthy\n23. Raspberry / healthy\n24. Soybean / healthy\n25. Squash / Powdery mildew\n26. Strawberry / Leaf scorch\n27. Strawberry / healthy\n28. Tomato / Bacterial spot\n29. Tomato / Early blight\n30. Tomato / Late blight\n31. Tomato / Leaf Mold\n32. Tomato / Septoria leaf spot\n33. Tomato / Spider mites Two-spotted spider mite\n34. Tomato / Target Spot\n35. Tomato / Tomato Yellow Leaf Curl Virus\n36. Tomato / Tomato mosaic virus\n37. Tomato / healthy",
+  "scoring": "作物和状态同时正确才算命中。宏平均 F1 按全部 38 类等权计算。"
+}
