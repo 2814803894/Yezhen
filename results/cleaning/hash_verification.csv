@@ -1,0 +1,8 @@
+﻿leaf_id,train_count,test_count,same_file,same_pixels
+Cherry_(including_sour)___healthy:::105.0,5,5,0,0
+Cherry_(including_sour)___healthy:::106.0,5,5,0,0
+unmapped:::Tomato___Late_blight:::ghlb2 leaf 8999,1,1,1,1
+unmapped:::Tomato___Late_blight:::ghlb_ps leaf 23.7 day 13,1,1,1,1
+unmapped:::Tomato___Late_blight:::ghlb_ps leaf 24 day 16,1,1,1,1
+unmapped:::Tomato___healthy:::gh_hl leaf 220,1,1,1,1
+unmapped:::Tomato___healthy:::gh_hl leaf 466.1,1,1,1,1
