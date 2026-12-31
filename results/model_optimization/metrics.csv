@@ -1,0 +1,2 @@
+﻿model,best_epoch,test_loss,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,parameters,training_time_minutes,peak_gpu_memory_gb
+MobileNetV3-Large + Weighted CE,2,0.01943617678404929,0.9943038565692408,0.9930222496061492,0.9917770562837163,0.992305089231422,0.9943141818158681,4250710,21.245156451666844,1.4484148025512695

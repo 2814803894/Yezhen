@@ -1,0 +1,23 @@
+{
+  "image_path": "data/raw/color/Apple___Apple_scab/0261a6e4-21f8-481a-8827-b674e6955644___FREC_Scab 3055.JPG",
+  "model": "MobileNetV3-Large",
+  "device": "cuda:0",
+  "latency_ms": 288.251300000411,
+  "top_predictions": [
+    {
+      "class_id": 0,
+      "class_name": "Apple___Apple_scab",
+      "confidence": 1.0
+    },
+    {
+      "class_id": 29,
+      "class_name": "Tomato___Early_blight",
+      "confidence": 3.650690513778976e-11
+    },
+    {
+      "class_id": 21,
+      "class_name": "Potato___Late_blight",
+      "confidence": 1.703249000173379e-11
+    }
+  ]
+}

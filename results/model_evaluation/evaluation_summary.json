@@ -1,0 +1,76 @@
+{
+  "test_size": 10709,
+  "num_classes": 38,
+  "models": [
+    {
+      "model": "Baseline CNN",
+      "best_epoch": 30,
+      "test_loss": NaN,
+      "accuracy": 0.9858997105238584,
+      "macro_precision": 0.9811078974107809,
+      "macro_recall": 0.9797741601581088,
+      "macro_f1": 0.9802447358805955,
+      "weighted_f1": 0.9858970328185561,
+      "parameters": 426694,
+      "latency_ms_mean": 0.5903659999603406,
+      "latency_ms_median": 0.5533499998814583,
+      "training_time_minutes": 115.29,
+      "peak_gpu_memory_gb": 1.271,
+      "source": "previous_notebook_output"
+    },
+    {
+      "model": "ResNet18",
+      "best_epoch": 30,
+      "test_loss": 0.020844203686075553,
+      "accuracy": 0.994397235969745,
+      "macro_precision": 0.9930448185423644,
+      "macro_recall": 0.9917735615173583,
+      "macro_f1": 0.9923151554749013,
+      "weighted_f1": 0.994404761938447,
+      "parameters": 11196006,
+      "latency_ms_mean": 4.184093000003486,
+      "latency_ms_median": 3.6738500002684304,
+      "training_time_minutes": 126.86835998333378,
+      "peak_gpu_memory_gb": 0.9307694435119628,
+      "source": "previous_notebook_output"
+    },
+    {
+      "model": "MobileNetV3-Large",
+      "best_epoch": 10,
+      "test_loss": 0.02022039642052586,
+      "accuracy": 0.994397235969745,
+      "macro_precision": 0.9932207944993184,
+      "macro_recall": 0.9917807677647591,
+      "macro_f1": 0.9924102019179424,
+      "weighted_f1": 0.9943980454994746,
+      "parameters": 4250710,
+      "latency_ms_mean": 8.989842000228236,
+      "latency_ms_median": 8.649949999380624,
+      "training_time_minutes": 83.50136749666672,
+      "peak_gpu_memory_gb": 1.448414325714111,
+      "source": "previous_notebook_output"
+    },
+    {
+      "model": "MobileNetV3-Large + Weighted CE",
+      "best_epoch": 2,
+      "test_loss": 0.01943617678404929,
+      "accuracy": 0.9943038565692408,
+      "macro_precision": 0.9930222496061492,
+      "macro_recall": 0.9917770562837163,
+      "macro_f1": 0.992305089231422,
+      "weighted_f1": 0.9943141818158681,
+      "parameters": 4250710,
+      "latency_ms_mean": NaN,
+      "latency_ms_median": NaN,
+      "training_time_minutes": 21.245156451666844,
+      "peak_gpu_memory_gb": 1.4484148025512695,
+      "source": "previous_notebook_output"
+    }
+  ],
+  "notes": [
+    "All models were evaluated on the same 38-class test split of 10,709 images, according to prior experiment records.",
+    "No model training is performed in this notebook.",
+    "Weighted CE did not improve the overall test Accuracy or Macro-F1 over the original MobileNetV3 in the recorded results.",
+    "Per-class improvement cannot be concluded without comparing per-class metrics."
+  ]
+}

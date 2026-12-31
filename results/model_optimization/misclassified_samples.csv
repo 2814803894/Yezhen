@@ -1,0 +1,62 @@
+﻿image_path,true_label_id,true_label,pred_label_id,pred_label,confidence,correct
+data/raw/color/Apple___healthy/15bacfc9-1875-48b3-9b91-8b60f030d7ca___RS_HL 7240.JPG,3,Apple___healthy,4,Blueberry___healthy,0.8129561,False
+data/raw/color/Apple___healthy/c89af5ca-be92-4d72-af08-56598771c4c3___RS_HL 5695.JPG,3,Apple___healthy,24,Soybean___healthy,0.49878767,False
+data/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2162861c-60d9-4831-b922-362d70a47b92___RS_GLSp 4554.JPG,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,9,Corn_(maize)___Northern_Leaf_Blight,0.9853812,False
+data/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/629273b6-9eaa-4084-b72b-ac856a9ef899___RS_GLSp 4636.JPG,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,9,Corn_(maize)___Northern_Leaf_Blight,0.6941601,False
+data/raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d007f0d4-30a4-4d9c-b193-09cef70b547b___RS_GLSp 4617 copy.jpg,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,9,Corn_(maize)___Northern_Leaf_Blight,0.9433286,False
+data/raw/color/Corn_(maize)___Common_rust_/RS_Rust 1949.JPG,8,Corn_(maize)___Common_rust_,9,Corn_(maize)___Northern_Leaf_Blight,0.99940467,False
+data/raw/color/Corn_(maize)___Common_rust_/RS_Rust 2150.JPG,8,Corn_(maize)___Common_rust_,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9547614,False
+data/raw/color/Corn_(maize)___Common_rust_/RS_Rust 2384.JPG,8,Corn_(maize)___Common_rust_,9,Corn_(maize)___Northern_Leaf_Blight,0.5870551,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/057c3f91-c15e-464b-b4ba-66b16dbe5149___RS_NLB 3565 copy.jpg,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.73902583,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/060f9d88-a58d-43d9-9c97-90acc56627ff___RS_NLB 4227.JPG,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9085615,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/15803dee-8071-49f1-81b6-fd3dedbc1c58___RS_NLB 4020 copy.jpg,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.999387,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/1bc4fef1-35f3-40da-9675-8b6a986839a1___RS_NLB 3791.JPG,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9587363,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/5c9325f7-10c4-4628-a6e5-f5932f1d4122___RS_NLB 4261.JPG,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.65837073,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/78d28bb5-2b07-42eb-aff8-d205eaf38fc9___RS_NLB 3967.JPG,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.552292,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/b68a6a63-8711-4f14-a5c6-ddcd8a2cae3e___RS_NLB 3847.JPG,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7008918,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/c4eb96b2-1345-46d0-a796-161042da21df___RS_NLB 0824 copy.jpg,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.86803806,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/e617de29-f6fb-4c0b-9995-49127fb4573c___RS_NLB 3601.JPG,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.74613416,False
+data/raw/color/Corn_(maize)___Northern_Leaf_Blight/e8527ec9-d83a-49c6-b0ed-1833e6350e23___RS_NLB 3796.JPG,9,Corn_(maize)___Northern_Leaf_Blight,7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.93132955,False
+data/raw/color/Peach___healthy/edebdf94-67a7-4d5e-8e0d-bc06494ad3d5___Rutg._HL 2464.JPG,17,Peach___healthy,3,Apple___healthy,0.6098147,False
+"data/raw/color/Pepper,_bell___healthy/42f083e2-272d-4f83-ad9a-573ee90e50ec___Screen Shot 2015-05-06 at 4.01.13 PM.png",19,"Pepper,_bell___healthy",16,Peach___Bacterial_spot,0.6550116,False
+data/raw/color/Potato___healthy/111cd9d8-4d27-4225-be9e-d29b21cf56b9___RS_HL 5419.JPG,22,Potato___healthy,24,Soybean___healthy,0.97081393,False
+data/raw/color/Potato___healthy/3a00204c-5e53-4e5d-95a6-f8819031744e___RS_HL 5420.JPG,22,Potato___healthy,24,Soybean___healthy,0.9941513,False
+data/raw/color/Potato___Late_blight/2565077d-44d3-4213-82c2-bf5ae9a64368___RS_LB 3295.JPG,21,Potato___Late_blight,30,Tomato___Late_blight,0.99951303,False
+data/raw/color/Potato___Late_blight/8b0ef54c-6d28-47bb-a657-287afbb8a620___RS_LB 3298.JPG,21,Potato___Late_blight,30,Tomato___Late_blight,0.9817454,False
+data/raw/color/Potato___Late_blight/93935af4-3aae-4dd6-90d9-fb28e439faf0___RS_LB 3299.JPG,21,Potato___Late_blight,30,Tomato___Late_blight,0.99969256,False
+data/raw/color/Potato___Late_blight/93d91b96-e024-477c-9b76-796e3f1614d4___RS_LB 3297.JPG,21,Potato___Late_blight,30,Tomato___Late_blight,0.9124737,False
+data/raw/color/Potato___Late_blight/bd632f59-ff1c-452f-b504-053fa95ab000___RS_LB 4356.JPG,21,Potato___Late_blight,30,Tomato___Late_blight,0.74562025,False
+data/raw/color/Raspberry___healthy/2acf2191-96db-4afa-bcdf-77590e0b7428___Mary_HL 6233.JPG,23,Raspberry___healthy,6,Cherry_(including_sour)___healthy,0.81023425,False
+data/raw/color/Raspberry___healthy/b00a6846-c092-4461-8b52-da94e81d960d___Mary_HL 9266.JPG,23,Raspberry___healthy,11,Grape___Black_rot,0.72095436,False
+data/raw/color/Raspberry___healthy/b1a516b2-f06e-4ed8-b402-493f65d9ab9f___Mary_HL 6237.JPG,23,Raspberry___healthy,6,Cherry_(including_sour)___healthy,0.8894541,False
+data/raw/color/Soybean___healthy/322876d6-8504-4753-ba6d-e3b21443ba57___RS_HL 3801.JPG,24,Soybean___healthy,6,Cherry_(including_sour)___healthy,0.80829775,False
+data/raw/color/Soybean___healthy/b32e4516-9cd7-4226-be52-26f413c97834___RS_HL 3512.JPG,24,Soybean___healthy,10,Corn_(maize)___healthy,0.3136766,False
+data/raw/color/Squash___Powdery_mildew/9dbe63d5-06ec-43cf-abe5-94a0a2c312c8___MD_Powd.M 9946.JPG,25,Squash___Powdery_mildew,0,Apple___Apple_scab,0.6515367,False
+data/raw/color/Tomato___Early_blight/06d0298e-18e5-4bf5-8d33-8feef6600f15___RS_Erly.B 7573.JPG,29,Tomato___Early_blight,28,Tomato___Bacterial_spot,0.98526496,False
+data/raw/color/Tomato___Early_blight/1bdb9ab4-1a7a-449a-b848-c446d7615d42___RS_Erly.B 8443.JPG,29,Tomato___Early_blight,30,Tomato___Late_blight,0.6685418,False
+data/raw/color/Tomato___Early_blight/3fa32b26-e7bb-493e-b7c2-c40e3f3df380___RS_Erly.B 9546.JPG,29,Tomato___Early_blight,28,Tomato___Bacterial_spot,0.61487436,False
+data/raw/color/Tomato___Early_blight/5ac54e63-40a4-4651-a900-fd3ab4d32bae___RS_Erly.B 7727.JPG,29,Tomato___Early_blight,30,Tomato___Late_blight,0.946018,False
+data/raw/color/Tomato___Early_blight/6021f415-8463-41eb-ad4c-4033f7d16798___RS_Erly.B 7710.JPG,29,Tomato___Early_blight,34,Tomato___Target_Spot,0.99633455,False
+data/raw/color/Tomato___Early_blight/a2ec9710-99ea-4dc5-a88c-69974e0557dc___RS_Erly.B 9412.JPG,29,Tomato___Early_blight,30,Tomato___Late_blight,0.70055914,False
+data/raw/color/Tomato___Early_blight/f7682a27-eeb7-4e22-89f0-df8531c5fb8f___RS_Erly.B 7728.JPG,29,Tomato___Early_blight,30,Tomato___Late_blight,0.9775442,False
+data/raw/color/Tomato___Early_blight/f7beb64a-f8be-46d8-b4ea-637fb71e7509___RS_Erly.B 7711.JPG,29,Tomato___Early_blight,30,Tomato___Late_blight,0.41326815,False
+data/raw/color/Tomato___Late_blight/15581dd8-f562-4301-856c-30be9302c470___GHLB2 Leaf 70.1.JPG,30,Tomato___Late_blight,28,Tomato___Bacterial_spot,0.93313557,False
+data/raw/color/Tomato___Leaf_Mold/56779b93-da91-4f00-b562-ed5114e6d378___Crnl_L.Mold 6635.JPG,31,Tomato___Leaf_Mold,35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.49092212,False
+data/raw/color/Tomato___Septoria_leaf_spot/52b3119d-4f5e-41b0-948f-7a1d3b1341eb___JR_Sept.L.S 8495.JPG,32,Tomato___Septoria_leaf_spot,24,Soybean___healthy,0.55023795,False
+data/raw/color/Tomato___Septoria_leaf_spot/83b691d5-053c-4f0b-9753-d4880dbefc76___JR_Sept.L.S 2513.JPG,32,Tomato___Septoria_leaf_spot,34,Tomato___Target_Spot,0.8596342,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/0e20026b-8b12-4c86-bd41-3e10ea0fae44___Com.G_SpM_FL 1668.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,34,Tomato___Target_Spot,0.961757,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/0f6a5f32-3d95-4ef1-bc01-ba36f2efb2b4___Com.G_SpM_FL 1661.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,34,Tomato___Target_Spot,0.55303866,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/12019ba6-405d-45b7-b0e6-5a6a665de0e7___Com.G_SpM_FL 8624.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,3,Apple___healthy,0.988122,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/3046afbf-4a9a-41fb-a64f-3f9e75af08e7___Com.G_SpM_FL 1623.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,34,Tomato___Target_Spot,0.9363634,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/3cf4bee8-cd23-461c-b1c4-1d857b37ad76___Com.G_SpM_FL 1223.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,37,Tomato___healthy,0.5209679,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/8a3d2ca0-3ee0-4506-9d69-e3f9b267d540___Com.G_SpM_FL 1662.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,34,Tomato___Target_Spot,0.8655232,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/cb50c515-6885-4fc5-903e-b9fbac229a37___Com.G_SpM_FL 1667.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,34,Tomato___Target_Spot,0.51949036,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/d962b1f4-8356-4c0b-ad76-da308c00a7b3___Com.G_SpM_FL 1622.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,34,Tomato___Target_Spot,0.5587744,False
+data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/d9d22025-cee6-4963-ac70-bfa8a7af30a2___Com.G_SpM_FL 1624.JPG,33,Tomato___Spider_mites Two-spotted_spider_mite,34,Tomato___Target_Spot,0.9912122,False
+data/raw/color/Tomato___Target_Spot/907d3187-4443-47c6-a006-5683efdc3f95___Com.G_TgS_FL 0705.JPG,34,Tomato___Target_Spot,32,Tomato___Septoria_leaf_spot,0.79697174,False
+data/raw/color/Tomato___Target_Spot/c400f472-f08a-4924-b6bf-86d8f59e306b___Com.G_TgS_FL 9927.JPG,34,Tomato___Target_Spot,3,Apple___healthy,0.54518753,False
+data/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/07548df2-dffa-40c0-9f37-752a0c99d810___YLCV_GCREC 5396.JPG,35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,28,Tomato___Bacterial_spot,0.566018,False
+data/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/13901a18-a9bf-48d7-a1a7-c6afd7d6bf87___YLCV_NREC 0130.JPG,35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,33,Tomato___Spider_mites Two-spotted_spider_mite,0.9966838,False
+data/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/3167dea8-47ef-4761-9e14-f7b66dcd976f___YLCV_NREC 2538.JPG,35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,33,Tomato___Spider_mites Two-spotted_spider_mite,0.96522194,False
+data/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/592a2e52-21b6-4245-ad65-15f263a24063___YLCV_NREC 2539.JPG,35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,33,Tomato___Spider_mites Two-spotted_spider_mite,0.516713,False
+data/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/71c057a9-9b84-4424-96a4-3c307eb1dad6___YLCV_NREC 2534.JPG,35,Tomato___Tomato_Yellow_Leaf_Curl_Virus,33,Tomato___Spider_mites Two-spotted_spider_mite,0.9985429,False
