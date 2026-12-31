@@ -1,0 +1,47 @@
+# Local credentials
+ai.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+# Download cache, reruns and private artifacts
+/downloads/
+/hf_cache/
+/weights/
+/models/*
+!/models/baseline_cnn_best.pth
+!/models/resnet18_best.pth
+!/models/mobilenetv3_best.pth
+!/models/mobilenetv3_weighted_best.pth
+/data/*
+!/data/splits/
+!/data/raw/
+/data/raw/*
+!/data/raw/color/
+/results/*/splits_snapshot/
+/results/flash/paired-*.csv
+*.ckpt
+*.pt
+*.onnx
+*.safetensors
+*.zip
+*.pdf
+*.pptx
+*.docx
+*.html.bak
+# Python, notebook and IDE state
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+node_modules/
+.DS_Store
+Thumbs.db

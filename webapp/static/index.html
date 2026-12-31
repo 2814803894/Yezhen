@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6ef">
+  <title>叶诊 · 植物病害识别</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+  <link rel="stylesheet" href="/static/explore.css">
+  <script src="/static/explore.js" defer></script>
+  <script src="/static/farm.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell navigation">
+      <a class="brand" href="/" aria-label="叶诊首页"><span class="brand-mark" aria-hidden="true">✦</span>叶诊</a>
+      <nav aria-label="主导航">
+        <button id="open-diagnosis" class="nav-link active" type="button" aria-current="page">叶片识别</button>
+        <button id="open-farm" class="nav-link" type="button">虚拟农场</button>
+        <button id="open-library" class="nav-link" type="button">病害图鉴</button>
+      </nav>
+      <a class="docs-link" href="/docs" target="_blank" rel="noopener">API 文档 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="diagnosis-view">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1>从一张叶片照片<br>识别植物病害</h1>
+          <p>上传清晰的单叶照片，查看识别结果、典型症状和可能的病因。</p>
+          <div class="coverage">覆盖 <strong>14</strong> 种植物 <span></span> <strong>38</strong> 个识别类别</div>
+        </div>
+        <figure class="hero-photo">
+          <img src="/sample.jpg" alt="带有深色病斑的苹果叶片">
+          <figcaption>PlantVillage 样图 · 苹果黑星病</figcaption>
+        </figure>
+      </div>
+
+      <div class="workspace">
+        <section class="panel upload-panel" aria-labelledby="upload-title">
+          <div class="panel-title"><h2 id="upload-title">上传叶片</h2><button class="text-button" id="sample-button" type="button">试用样图 <span aria-hidden="true">↗</span></button></div>
+          <input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+          <button id="dropzone" class="dropzone" type="button" aria-describedby="file-types">
+            <span class="upload-icon" aria-hidden="true">↑</span>
+            <span class="drop-title">点击或拖入叶片照片</span>
+            <span id="file-types">JPG、PNG、WebP · 单张 10 MB 以内</span>
+          </button>
+          <figure id="preview-frame" class="preview-frame" hidden>
+            <img id="preview" alt="待识别的叶片照片">
+            <figcaption><span id="filename"></span><button class="text-button" id="replace-image" type="button">更换图片</button></figcaption>
+          </figure>
+          <button id="predict" class="primary full" type="button" disabled>开始识别 <span aria-hidden="true">→</span></button>
+          <p id="upload-error" class="error" role="alert" hidden></p>
+          <p class="photo-tip">尽量使用自然光，让完整叶片和病斑清晰入镜。</p>
+        </section>
+
+        <section class="panel result-panel" aria-labelledby="result-title" aria-busy="false">
+          <div class="panel-title"><h2 id="result-title">识别结果</h2><span id="result-status" class="state">等待上传</span></div>
+          <p id="result-empty" class="empty" role="status">识别完成后，这里会显示最可能的类别和对应的知识库说明。</p>
+          <div id="result" hidden>
+            <div class="result-summary">
+              <div><p id="result-crop"></p><h3 id="result-name"></h3></div>
+              <div id="score-block" class="score"><strong id="result-score"></strong><span>模型得分</span></div>
+            </div>
+            <p id="result-message" class="muted"></p>
+            <details class="alternatives">
+              <summary>查看模型前三候选</summary><ul id="candidate-list"></ul>
+            </details>
+            <div id="result-knowledge"></div>
+            <section class="chat" aria-labelledby="chat-title">
+              <h3 id="chat-title">继续问这片叶子</h3>
+              <div class="prompts" aria-label="常见问题">
+                <button type="button" data-question="这是什么病害？">这是什么？</button>
+                <button type="button" data-question="为什么会这样？">为什么会这样？</button>
+                <button type="button" data-question="下一步应该观察什么？">下一步观察什么？</button>
+              </div>
+              <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="问答记录"></div>
+              <form id="ask-form" class="ask-form">
+                <label class="sr-only" for="question">关于当前叶片的问题</label>
+                <input id="question" maxlength="300" placeholder="例如：为什么会出现这些斑点？" required>
+                <button type="submit" class="primary" id="send">发送</button>
+              </form>
+            </section>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="farm-view" hidden></section>
+    <section id="study-view" hidden></section>
+    <section id="library-view" hidden aria-labelledby="library-title">
+      <div class="library-header">
+        <h1 id="library-title">植物百科探索馆</h1>
+        <label for="library-search">按作物、病害或症状查找</label>
+        <input type="search" id="library-search" placeholder="例如：番茄、黑星病、叶片卷曲">
+        <p id="library-status" role="status"></p>
+      </div>
+      <div id="library-list" class="library-grid"></div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>植物病害识别 · 课程项目</span><span>识别模型为 MobileNetV3-Large，结果供观察参考。</span></footer>
+</body>
+</html>

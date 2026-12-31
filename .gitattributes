@@ -1,0 +1,11 @@
+* text=auto
+*.pth binary
+*.npz binary
+*.npy binary
+*.png binary
+*.jpg binary
+*.JPG binary
+*.jpeg binary
+*.ipynb text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
